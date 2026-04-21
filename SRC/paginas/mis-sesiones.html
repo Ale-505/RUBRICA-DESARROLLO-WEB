@@ -4,12 +4,13 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Mis Sesiones – MyTeacher</title>
+  <!-- Enlace a la hoja de estilos principal -->
   <link rel="stylesheet" href="../css/styles.css"/>
 </head>
 <body>
 
 <div class="dashboard">
-  <!-- Sidebar -->
+  <!-- Sidebar: Menú de navegación lateral fijo -->
   <aside class="sidebar">
     <div class="sidebar-logo">
       <span class="logo-icon">
@@ -19,6 +20,7 @@
     </div>
 
     <nav class="sidebar-nav">
+      <!-- Enlaces de navegación con iconos SVG -->
       <a href="dashboard-estudiante.html" class="sidebar-link">
         <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         Inicio
@@ -37,6 +39,7 @@
       </a>
     </nav>
 
+    <!-- Sección inferior de la barra lateral -->
     <div class="sidebar-bottom">
       <a href="#" class="sidebar-link">
         <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -45,9 +48,9 @@
     </div>
   </aside>
 
-  <!-- Main -->
+  <!-- Main: Contenido principal del dashboard -->
   <div class="dashboard-main">
-    <!-- Topbar -->
+    <!-- Topbar: Barra superior con búsqueda y perfil de usuario -->
     <div class="dashboard-topbar">
       <div class="topbar-search">
         <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -61,7 +64,7 @@
       </div>
     </div>
 
-    <!-- Content -->
+    <!-- Content: Área de contenido dinámico -->
     <div class="dashboard-content">
       <div class="sessions-header">
         <h2>Mis Sesiones</h2>
@@ -71,16 +74,16 @@
         </a>
       </div>
 
-      <!-- Tabs -->
+      <!-- Tabs: Filtros para tipos de sesiones -->
       <div class="sessions-tabs">
         <button class="session-tab active">Próximas (3)</button>
         <button class="session-tab">Pasadas (12)</button>
         <button class="session-tab">Canceladas (1)</button>
       </div>
 
-      <!-- Sessions list -->
+      <!-- Sessions list: Listado de tarjetas de sesiones -->
       <div class="sessions-list-full">
-        <!-- Session 1: today, join -->
+        <!-- Tarjeta de sesión: Hoy -->
         <div class="session-full-card">
           <div class="session-date-badge">
             <div class="day-label">HOY</div>
@@ -106,7 +109,7 @@
           </div>
         </div>
 
-        <!-- Session 2: tomorrow -->
+        <!-- Tarjeta de sesión: Mañana -->
         <div class="session-full-card">
           <div class="session-date-badge" style="background:var(--gray-100);">
             <div class="day-label" style="color:var(--gray-500);">MÑN</div>
@@ -132,7 +135,7 @@
           </div>
         </div>
 
-        <!-- Session 3: future -->
+        <!-- Tarjeta de sesión: Futura -->
         <div class="session-full-card">
           <div class="session-date-badge" style="background:var(--gray-100);">
             <div class="day-label" style="color:var(--gray-500);">20 OCT</div>
