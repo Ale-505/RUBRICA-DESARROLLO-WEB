@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Completa tu Perfil – MyTeacher</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+</head>
+<body>
+
+<div class="onboarding-page">
+  <!-- Topbar -->
+  <nav class="onboarding-nav">
+    <div class="nav-logo">
+      <span class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </span>
+      MyTeacher
+    </div>
+    <a href="dashboard-estudiante.html" class="skip-link">Omitir por ahora</a>
+  </nav>
+
+  <!-- Body -->
+  <div class="onboarding-body">
+    <h2>Completa tu perfil</h2>
+    <p>Ayúdanos a personalizar tu experiencia y mostrarte los tutores adecuados.</p>
+
+    <!-- Educational info card -->
+    <div class="profile-card">
+      <h3>Información educativa</h3>
+
+      <div class="form-section">
+        <p class="form-label">Nivel educativo actual</p>
+        <div class="tags-row">
+          <span class="tag">Escolar</span>
+          <span class="tag active">Bachillerato</span>
+          <span class="tag">Universidad</span>
+          <span class="tag">Profesional</span>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <p class="form-label">Materias de interés (Selecciona varias)</p>
+        <div class="tags-row">
+          <span class="tag active">Matemáticas</span>
+          <span class="tag">Física</span>
+          <span class="tag active">Programación</span>
+          <span class="tag">Idiomas</span>
+          <span class="tag">Química</span>
+          <span class="tag">Otras</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tutoring preference card -->
+    <div class="profile-card">
+      <h3>Preferencia de tutoría</h3>
+
+      <div class="form-section">
+        <p class="form-label">Tipo de tutoría</p>
+        <div class="tags-row">
+          <span class="tag active">Online</span>
+          <span class="tag">Presencial</span>
+          <span class="tag">Ambas</span>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <p class="form-label">Ubicación (Si es presencial)</p>
+        <div class="location-input-wrap">
+          <input type="text" class="form-input" placeholder="Selecciona tu ciudad..."/>
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="onboarding-footer">
+      <a href="dashboard-estudiante.html" class="btn btn-primary btn-lg">Guardar perfil</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

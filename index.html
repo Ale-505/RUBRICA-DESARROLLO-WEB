@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MyTeacher – Aprende más rápido con tutores expertos</title>
+  <!-- Hoja de estilos principal del proyecto -->
+  <<link rel="stylesheet" href="SRC/css/styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR – Barra de navegación principal
+     Contiene: logo, enlaces de sección y botones de acción
+     ============================================================ -->
+<header>
+  <nav class="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo con ícono SVG y nombre de la plataforma -->
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">
+          <!-- Ícono de capas/libros representando educación -->
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </span>
+        MyTeacher
+      </a>
+
+      <!-- Enlaces de navegación hacia las secciones principales -->
+      <ul class="nav-links">
+        <li><a href="#">Para Estudiantes</a></li>
+        <li><a href="#">Para Tutores</a></li>
+        <li><a href="#">Materias</a></li>
+        <li><a href="#">Cómo funciona</a></li>
+      </ul>
+
+      <!-- Botones de autenticación: login y registro -->
+      <div class="nav-actions">
+        <a href="SRC/paginas/login.html" class="btn btn-secondary">Iniciar Sesión</a>
+        <a href="SRC/paginas/registro.html" class="btn btn-primary">Registrarse</a>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- ============================================================
+     CONTENIDO PRINCIPAL
+     ============================================================ -->
+<main>
+
+  <!-- ------------------------------------------------------------
+       SECCIÓN HERO – Presentación principal de la plataforma
+       Incluye: titular, descripción, CTAs y prueba social
+       ------------------------------------------------------------ -->
+  <section style="background: white;">
+    <div class="hero">
+
+      <!-- Columna izquierda: texto e interacciones del hero -->
+      <div class="hero-content">
+
+        <!-- Etiqueta/badge de distinción de la plataforma -->
+        <div class="hero-badge">
+          <!-- Ícono de estrella para reforzar el badge -->
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Plataforma #1 de Tutorías
+        </div>
+
+        <!-- Título principal con palabra clave resaltada -->
+        <h1 class="hero-title">Aprende más rápido con <span>tutores expertos</span></h1>
+
+        <!-- Descripción breve del valor de la plataforma -->
+        <p class="hero-desc">Encuentra tutores en línea o presenciales para cualquier materia. Conecta con profesionales calificados y alcanza tus metas educativas a tu propio ritmo.</p>
+
+        <!-- Botones de llamada a la acción principales -->
+        <div class="hero-actions">
+          <a href="paginas/buscar-tutores.html" class="btn btn-primary btn-lg">Buscar tutores</a>
+          <a href="paginas/registro.html" class="btn btn-secondary btn-lg">Convertirme en tutor</a>
+        </div>
+
+        <!-- Prueba social: avatares de usuarios + calificación de estrellas -->
+        <div class="hero-social-proof">
+          <!-- Avatares con iniciales y colores de fondo distintos -->
+          <div class="avatars">
+            <span style="background:#6366F1;">JP</span>
+            <span style="background:#F59E0B;">MC</span>
+            <span style="background:#10B981;">AR</span>
+            <span style="background:#EF4444;">LG</span>
+          </div>
+          <!-- Calificación y conteo de estudiantes satisfechos -->
+          <div>
+            <div class="stars">★★★★★</div>
+            <div class="social-text">Más de 10,000 estudiantes satisfechos</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Columna derecha: imagen ilustrativa del hero -->
+      <div class="hero-img">
+        <!-- Placeholder visual con gradiente azul y emoji representativo -->
+        <div class="hero-img-placeholder" style="background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 50%, #BFDBFE 100%); border-radius: 20px; display:flex; align-items:center; justify-content:center;">
+          <div style="text-align:center; padding: 40px;">
+            <div style="font-size: 80px; margin-bottom:16px;">👩‍💻</div>
+            <p style="color: var(--primary); font-weight: 600; font-size: 15px;">Estudiante aprendiendo en línea</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------
+       SECCIÓN CÓMO FUNCIONA – Explicación del proceso en 3 pasos
+       ------------------------------------------------------------ -->
+  <section class="section section-alt">
+    <div class="section-inner section-center">
+
+      <!-- Encabezado de sección -->
+      <h2>¿Cómo funciona MyTeacher?</h2>
+      <p class="section-subtitle">Un proceso simple diseñado para conectarte con el tutor ideal en minutos, no en días.</p>
+
+      <!-- Cuadrícula de pasos del proceso -->
+      <div class="steps-grid">
+
+        <!-- Paso 1: Búsqueda de tutor -->
+        <div class="step-card">
+          <div class="step-icon">
+            <!-- Ícono de lupa para búsqueda -->
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>1. Busca tu tutor</h3>
+          <p>Filtra por materia, nivel educativo, disponibilidad y presupuesto. Encuentra el perfil que mejor se adapte a tus necesidades de aprendizaje.</p>
+        </div>
+
+        <!-- Paso 2: Reserva de sesión -->
+        <div class="step-card">
+          <div class="step-icon">
+            <!-- Ícono de calendario para reservas -->
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>2. Reserva una sesión</h3>
+          <p>Selecciona un horario disponible en el calendario del tutor y confirma tu reserva. Puedes elegir clases virtuales o presenciales.</p>
+        </div>
+
+        <!-- Paso 3: Aprendizaje y evaluación -->
+        <div class="step-card">
+          <div class="step-icon">
+            <!-- Ícono de cámara de video para clases en línea -->
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          </div>
+          <h3>3. Aprende y evalúa</h3>
+          <p>Conéctate a la clase a través de nuestra plataforma de video integrada. Al finalizar, califica tu experiencia para ayudar a otros estudiantes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------
+       SECCIÓN MATERIAS – Catálogo de áreas de estudio disponibles
+       Cada tarjeta enlaza a la página de búsqueda de tutores
+       ------------------------------------------------------------ -->
+  <section class="section">
+    <div class="section-inner section-center">
+
+      <!-- Encabezado de sección -->
+      <h2>Explora nuestras materias</h2>
+      <p class="section-subtitle">Desde apoyo escolar básico hasta preparación universitaria y habilidades profesionales.</p>
+
+      <!-- Cuadrícula de tarjetas por materia -->
+      <div class="subjects-grid">
+
+        <!-- Tarjeta: Matemáticas -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de libro -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <h4>Matemáticas</h4>
+          <span>1,240 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Idiomas -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de globo terráqueo -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <h4>Idiomas</h4>
+          <span>980 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Ciencias -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de tabla/cuadrícula representando ciencias -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v11m0 0H5m4 0h10m0 0V3m0 8v5a2 2 0 0 1-2 2H9"/></svg>
+          <h4>Ciencias</h4>
+          <span>850 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Programación -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de código (chevrons) -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <h4>Programación</h4>
+          <span>620 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Música -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de nota musical -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          <h4>Música</h4>
+          <span>410 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Artes -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de globo con trazos artísticos -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+          <h4>Artes</h4>
+          <span>320 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Negocios -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de signo de dólar representando negocios -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <h4>Negocios</h4>
+          <span>540 tutores</span>
+        </a>
+
+        <!-- Tarjeta: Humanidades -->
+        <a href="paginas/buscar-tutores.html" class="subject-card">
+          <!-- Ícono de libro con marcadores -->
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="12" y1="6" x2="12" y2="6"/><line x1="12" y1="11" x2="12" y2="11"/></svg>
+          <h4>Humanidades</h4>
+          <span>780 tutores</span>
+        </a>
+
+      </div>
+
+      <!-- Botón para ver el catálogo completo de materias -->
+      <div class="subjects-more">
+        <a href="paginas/buscar-tutores.html" class="btn btn-secondary btn-lg">Ver todas las materias</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------
+       SECCIÓN CTA BANNER – Llamada a la acción final
+       Invita al usuario a registrarse o unirse como tutor
+       ------------------------------------------------------------ -->
+  <section class="cta-banner">
+    <div class="cta-banner-inner">
+
+      <!-- Titular y subtítulo de motivación -->
+      <h2>¿Listo para comenzar a aprender?</h2>
+      <p>Únete a miles de estudiantes que ya están alcanzando sus metas con MyTeacher.</p>
+
+      <!-- Botones de acción: registro de estudiante y registro de tutor -->
+      <div class="cta-actions">
+        <a href="paginas/registro.html" class="btn btn-outline-white btn-lg">Crear cuenta gratis</a>
+        <!-- Botón con estilo invertido (fondo blanco, texto primario) -->
+        <a href="paginas/registro.html" class="btn btn-primary btn-lg" style="background: white; color: var(--primary);">Quiero ser tutor</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER – Pie de página con información de la empresa,
+     enlaces de navegación secundaria y créditos legales
+     ============================================================ -->
+<footer class="footer">
+  <div class="footer-inner">
+
+    <!-- Cuadrícula del footer: marca + 3 columnas de enlaces -->
+    <div class="footer-grid">
+
+      <!-- Columna de marca: logo, descripción y redes sociales -->
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <!-- Logo del footer con ícono en blanco -->
+          <span class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="white"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </span>
+          MyTeacher
+        </div>
+        <p>Conectando estudiantes ambiciosos con tutores excepcionales en todo el mundo.</p>
+
+        <!-- Iconos de redes sociales: Twitter, Facebook, Instagram -->
+        <div class="footer-social">
+          <!-- Twitter/X -->
+          <a href="#"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <!-- Facebook -->
+          <a href="#"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <!-- Instagram -->
+          <a href="#"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        </div>
+      </div>
+
+      <!-- Columna 1: enlaces de la plataforma -->
+      <div class="footer-col">
+        <h5>Plataforma</h5>
+        <a href="paginas/buscar-tutores.html">Buscar tutores</a>
+        <a href="#">Cómo funciona</a>
+        <a href="#">Precios</a>
+        <a href="#">Materias</a>
+      </div>
+
+      <!-- Columna 2: enlaces para tutores -->
+      <div class="footer-col">
+        <h5>Tutores</h5>
+        <a href="paginas/registro.html">Conviértete en tutor</a>
+        <a href="#">Reglas para tutores</a>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Historias de éxito</a>
+      </div>
+
+      <!-- Columna 3: enlaces corporativos -->
+      <div class="footer-col">
+        <h5>Compañía</h5>
+        <a href="#">Sobre nosotros</a>
+        <a href="#">Carreras</a>
+        <a href="#">Blog</a>
+        <a href="#">Contacto</a>
+      </div>
+
+    </div>
+
+    <!-- Barra inferior del footer: copyright y enlaces legales -->
+    <div class="footer-bottom">
+      <span>© 2024 MyTeacher. Todos los derechos reservados.</span>
+      <!-- Enlaces de política legal -->
+      <div class="footer-bottom-links">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos de servicio</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

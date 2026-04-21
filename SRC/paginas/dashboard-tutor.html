@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Tutor – MyTeacher</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+</head>
+<body>
+
+<div class="dashboard">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="white" width="18" height="18"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </span>
+      MyTeacher
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard-tutor.html" class="sidebar-link active">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Resumen
+      </a>
+      <a href="#" class="sidebar-link">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Mi Calendario
+      </a>
+      <a href="#" class="sidebar-link">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3zm-8.27 4a2 2 0 0 1-3.46 0"/></svg>
+        Solicitudes
+      </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="#" class="sidebar-link">
+        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Perfil
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="dashboard-main">
+    <!-- Topbar -->
+    <div class="dashboard-topbar">
+      <div class="availability-bar" style="margin-bottom:0;">
+        <span class="availability-dot"></span>
+        Disponible
+      </div>
+      <div class="topbar-right" style="margin-left:auto;">
+        <div class="topbar-icon">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </div>
+        <div class="avatar-placeholder" style="background:#6366F1;">M</div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="dashboard-content">
+      <div class="dashboard-greeting">
+        <span style="color:var(--primary); font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:0.04em;">Modo Tutor</span>
+        <h2>Hola, María. Este es tu resumen.</h2>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">12</div>
+            <div class="stat-label">Tutorías programadas</div>
+          </div>
+        </div>
+        <div class="stat-card highlight">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3zm-8.27 4a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">3</div>
+            <div class="stat-label">Solicitudes pendientes</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">4.9</div>
+            <div class="stat-label">Calificación promedio</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two columns -->
+      <div class="two-col-grid">
+        <!-- Requests -->
+        <div class="panel">
+          <h3>Solicitudes de estudiantes</h3>
+          <div class="request-card">
+            <div class="request-header">
+              <div class="request-user">
+                <div class="tutor-avatar-placeholder" style="background:#F59E0B; width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:700; color:white; flex-shrink:0;">JP</div>
+                <div>
+                  <h4>Juan Pérez</h4>
+                  <p style="font-size:12px; color:var(--gray-500);">Matemáticas • Mañana, 10:00 AM</p>
+                </div>
+              </div>
+              <span class="badge-online">Online</span>
+            </div>
+            <div class="request-msg">
+              "Hola María, necesito ayuda para repasar álgebra antes de mi examen el viernes."
+            </div>
+            <div class="request-actions">
+              <button class="btn btn-secondary btn-full">Rechazar</button>
+              <button class="btn btn-primary btn-full">Aceptar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming sessions -->
+        <div class="panel">
+          <h3>Próximas sesiones</h3>
+          <div class="sessions-list">
+            <div class="session-row">
+              <div class="session-row-date">
+                <div class="s-day">HOY</div>
+                <div class="s-time">15:00</div>
+              </div>
+              <div class="session-row-info">
+                <h4>Matemáticas</h4>
+                <p>
+                  <span class="avatar-xxs" style="width:16px; height:16px; font-size:8px; background:var(--primary); display:inline-flex; align-items:center; justify-content:center; border-radius:50%; color:white; font-weight:700;">A</span>
+                  Ana S.
+                </p>
+              </div>
+              <div class="session-row-actions">
+                <button class="btn btn-primary btn-sm">Iniciar</button>
+              </div>
+            </div>
+
+            <hr style="border:none; border-top:1px solid var(--gray-100);"/>
+
+            <div class="session-row">
+              <div class="session-row-date muted">
+                <div class="s-day">MÑN</div>
+                <div class="s-time">09:00</div>
+              </div>
+              <div class="session-row-info">
+                <h4>Física</h4>
+                <p>
+                  <span class="avatar-xxs" style="width:16px; height:16px; font-size:8px; background:var(--accent); display:inline-flex; align-items:center; justify-content:center; border-radius:50%; color:white; font-weight:700;">P</span>
+                  Pedro M.
+                </p>
+              </div>
+              <div class="session-row-actions">
+                <button class="btn btn-secondary btn-sm">Detalles</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
